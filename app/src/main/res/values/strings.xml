@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Health Tracker App</string>
+    <string name="today">Today\'s Summary</string>
+</resources>
